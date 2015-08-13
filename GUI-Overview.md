@@ -1,72 +1,39 @@
-
-
 # Introduction #
 
-Visual representation helps immensely in portraying data. Netflux may be used in conjunction with Cytoscape to create a picture of your network, and how the signal propagates through your network.
+Netflux provides a simple graphical user interface (GUI) for users to manipulate their network.
 
-# Requirements #
-  * Cytoscape, which can be found at http://cytoscape.org/
+# Access #
 
-# How To Create A Visual Representation of Your Network Using Cytoscape #
-
-  1. If you have not done so already, export the Cytoscape network files from the “Export Cytoscape Network” button found on the GUI. Then locate the Cytoscape network (.sif) and nodeAttribute (.txt) files.
-  1. Also if you have not done so already, export the data sheet by clicking on the “Export Data” button, and remember its location.
-  1. Open Cytoscape.  In order to animate the simulation, you’ll need to download the Dynamic Expression plug-in.
-  1. Download Dynamic Expression at the Cytoscape website. To do this, click on the following link http://chianti.ucsd.edu/cyto_web/plugins/index.php.
-    * On the Cytoscape 2.x Plugins page, select “Analysis” tab to expand it, then select the dynamicXpr plug-in to download it. Below is a picture of the dynamicXpr plug-in.
-![http://people.virginia.edu/~jjs3g/netflux/NetfluxWikiPics/Figure_4.jpg](http://people.virginia.edu/~jjs3g/netflux/NetfluxWikiPics/Figure_4.jpg)
-
-5. After dynamicXpr is downloaded, go to the folder containing the file. Move dynamicXpr to the “plugins” folder in the Cytoscape directory.
-  * When Dynamic Expression is downloaded correctly, you will see the Dynamic Expression command under “Plugins” (Picture below).![http://people.virginia.edu/~jjs3g/netflux/NetfluxWikiPics/Figure_5.jpg](http://people.virginia.edu/~jjs3g/netflux/NetfluxWikiPics/Figure_5.jpg)
-Now you will need to import 3 files: a network (.sif), a node attribute (.txt) and a viz map properties (.props) file.
-
-6. To import the network go to
-
-> File --> Import --> Network (Multiple File Types)...
-
-Browse to the .sif file that located in Step 1. There should now be a network in Cytoscape’s network area (figure below).
+Users can access the GUI in 2 ways:
+  1. Without MATLAB, run Netflux.exe ([follow the instructions for 'MATLAB Independent'](GettingStarted#MATLAB_Independent.md))
+  1. Using MATLAB, run Netflux.m ([follow the instructions for 'MATLAB Dependent'](GettingStarted#MATLAB_Dependent.md))
 
 
-![http://people.virginia.edu/~jjs3g/netflux/NetfluxWikiPics/Figure_6.jpg](http://people.virginia.edu/~jjs3g/netflux/NetfluxWikiPics/Figure_6.jpg)
 
-7. To import the node attribute go to
-
-> File --> Import --> Node Attributes…
-
-Browse to the `[NetworkName]_nodeAttributes.txt` file that you should have located in Step 1. It should be located where you extracted NetfluxSource.zip and named `[networkname]_nodeAttributes.txt`. To display the node attributes, select the ‘Node Attribute Browser’ in the Data Panel, and then select the icon ('Select Attributes') above the ID column.  Check which attributes you would like to see in the Data Panel (figure below).
-
-![http://people.virginia.edu/~jjs3g/netflux/NetfluxWikiPics/Figure_7.jpg](http://people.virginia.edu/~jjs3g/netflux/NetfluxWikiPics/Figure_7.jpg)
-
-8. To import the Vizmap properties file go to
-
-> File --> Import --> Vizmap Property File…
-
-Browse to the Vizmap Properties file named Cytoscape\_vizmapper.props located in the NetfluxSC folder.
-
-9. Under Control Panel, select the VizMapper tab, then select QDE network.
-
-![http://people.virginia.edu/~jjs3g/netflux/NetfluxWikiPics/Figure_8.jpg](http://people.virginia.edu/~jjs3g/netflux/NetfluxWikiPics/Figure_8.jpg)
-
-10. You will also need to select the Hierarchic layout for the network. To do so, go to
-
-> Layout --> yFiles --> Hierarchic
-Your network will now look something like this:
-
-![http://people.virginia.edu/~jjs3g/netflux/NetfluxWikiPics/Figure_9.jpg](http://people.virginia.edu/~jjs3g/netflux/NetfluxWikiPics/Figure_9.jpg)
-
-11. At the top of Cytoscape in the toolbar, select Plugins, then select Dynamic Expression (Figure 5). On the Dynamic Expression Window, click on Browse to choose an expression file. The expression file will be the data file (.txt) that you exported in Step 2.
-
-After selecting the date file, you will have a window like below.
+# GUI #
 
 
-![http://people.virginia.edu/~jjs3g/netflux/NetfluxWikiPics/Figure_10.jpg](http://people.virginia.edu/~jjs3g/netflux/NetfluxWikiPics/Figure_10.jpg)
+![http://people.virginia.edu/~jjs3g/netflux/NetfluxWikiPics/Figure_1.jpg](http://people.virginia.edu/~jjs3g/netflux/NetfluxWikiPics/Figure_1.jpg)
 
-Each color represents a specie’s fractional activation. The color map looks like this:
-
-![http://people.virginia.edu/~jjs3g/netflux/NetfluxWikiPics/colormap.jpg](http://people.virginia.edu/~jjs3g/netflux/NetfluxWikiPics/colormap.jpg)
-
-With blue being fully inhibited and red being fully activated.
-
-12. Click the ‘Play’ button on the Dynamic Expression window to start.
-
-![http://people.virginia.edu/~jjs3g/netflux/NetfluxWikiPics/Figure_11.jpg](http://people.virginia.edu/~jjs3g/netflux/NetfluxWikiPics/Figure_11.jpg)
+  1. **_Simulation Time_** – Input the time (in seconds) that you want to simulate your reaction. The time starts from the previous simulation time. For example, if you Simulated the reaction for 10 seconds previously, and Simulated again for 10 seconds, the Graph and Data will show for 20 seconds. “Reset Simulation” in order to start from time zero.
+  1. **_Species to Plot_** – The species highlighted will be the species plotted in the graph. Control+click in order to plot multiple species at once. The plotting occurs after you push “Simulate!”
+  1. **_Simulate!_** – Causes the simulation to occur
+  1. **_Plot_** – Replot the graph without running through another time step. For example, you forgot to plot Species B with Species A and you do not want to go through another time step.
+  1. **_Reset Parameters_** – Resets all species and reaction parameters.
+  1. **_Reset Simulation_** – Resets the starting time to zero and clears the graph. Does **NOT** reset the parameters.
+  1. **_Status Text_** – Displays various messages depending on your actions
+  1. **_Species List_**  - A drop down menu for you to select which species to alter
+  1. **_Tau_** – A slider bar for you to alter the reaction time constant parameter of your selected species
+  1. **_Yinit_** – A slider bar for you to alter the initial y parameter of your selected species
+  1. **_Ymax_** – A slider bar for you to alter the ‘ymax’ parameter of your selected species
+  1. **_Reaction List_** – A drop down menu for you to select which reaction to alter
+  1. **_Weight_** – A slider bar for you to alter the reaction weight parameter of your selected reaction
+  1. **_n_** – A slider bar for you to alter the hill coefficient parameter of your selected reaction
+  1. **_k_** – A slider bar for you to alter the half-maximal effective concentration parameter of your selected reaction
+  1. **_Open Model_** – Loads an Excel file. Doing so will reset all parameters and graphs.
+  1. **_Copy Plot_** – Copies the current plot in a separate window.
+  1. **_Export Data_** – Exports the data for each species at one-second intervals into a text file for use in programs such as Cytoscape (http://www.cytoscape.org/).
+    * Note a: the data are space delimited.
+  1. **_Export Cytoscape Network_** – Exports the data for each species into _yournetworkmodel.sif_ and _yournetworkmodel\_nodeAttributes.txt_ for use in Cytoscape.
+  1. **_Export ODE List_** - Exports the ODE list
+  1. **_About Netflux_** - Displays the About window
