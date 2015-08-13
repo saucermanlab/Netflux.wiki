@@ -1,6 +1,6 @@
 
 
-Current Version: **0.07 alpha**
+Current Version: **1.0**
 
 # Introduction #
 
@@ -27,6 +27,3 @@ Netflux comes in two flavors:
 
   * Windows XP/Vista/7 (32 or 64 bit)
   * (Optional) MATLAB `R2009b` or higher (Only if you plan to use the MATLAB Dependent version)
-  * (Optional) MATLAB Component Runtime 4.11 (Only if you plan to use the MATLAB Independent version)
-
-As of 7/22/10, Netflux has not been tested on a Mac or Linux OS.
