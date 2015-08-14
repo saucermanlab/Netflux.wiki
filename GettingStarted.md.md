@@ -16,7 +16,7 @@ As such, there are two different ways to get started.  Choose the link below tha
 
   1. Double click Netflux Installer.exe in the "Netflux Compiled" Folder to install Netflux and the required Matlab Compiler Runtime. Be sure to create a desktop icon and double click to start the program. 
   1. In the File menu, select Open Model. A dialog box will prompt you for an Excel file that contains your network; input your network Excel file (or exampleNet.xls if you do not have one).
-  1. The [GUI](GUIOverview#GUI.md) Status Text will indicate that your file was loaded successfully.
+  1. The [GUI](GUIOverview#GUIOverview.md) Status Text will indicate that your file was loaded successfully.
 
 
 
