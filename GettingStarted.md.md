@@ -27,13 +27,13 @@ As such, there are two different ways to get started.  Choose the link below tha
      * license.txt - license file for Netflux software. 
 
  The MATLAB source code can be found in the "Netflux" folder. Extract these files into your current working directory to use. 
-    * Documentation
-    * exampleNet.xls – An example Network Excel File
-    * license.txt – license for the program
-    * Cytoscape\_vizmapper.props – visual property file for Cytoscape
-    * Netflux.m – The main Netflux program
-    * +gui - m files needed for the Netflux Gui
-    * +util - m files needed for Netflux to run
+     * Documentation
+     * exampleNet.xls – An example Network Excel File
+     * license.txt – license for the program
+     * Cytoscape\_vizmapper.props – visual property file for Cytoscape
+     * Netflux.m – The main Netflux program
+     * +gui - m files needed for the Netflux Gui
+     * +util - m files needed for Netflux to run
 
 ## Using Netflux with MATLAB ##
   1. Run Netflux.m.
