@@ -38,4 +38,3 @@ As such, there are two different ways to get started.  Choose the link below tha
 ## Using Netflux with MATLAB ##
   1. Run Netflux.m.
   1. In the File menu, select Open Model, then input your network Excel file.
-  1. The [GUI](GUIOverview) Status Text will indicate that your file was loaded successfully.
