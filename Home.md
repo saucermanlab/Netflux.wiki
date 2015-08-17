@@ -1,4 +1,4 @@
-**Note: This Wiki was written for an old version of Netflux, for the most current documentation refer to the "Netflux Documentation.docx" file found in the GitHub folders.**
+**Note: This Wiki was written for an older version of Netflux, for the most current documentation refer to the "Netflux Documentation.docx" file found in the GitHub folders.**
 
  * [Overview](NetfluxOverview.md)
   * [Getting Started](GettingStarted.md)
